@@ -1,0 +1,7 @@
+# Packet Tracer files are binary: never try to diff or merge them
+*.pkt binary
+*.pka binary
+
+# Normalize line endings for text files
+*.md   text eol=lf
+*.txt  text eol=lf

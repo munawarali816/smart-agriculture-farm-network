@@ -1,0 +1,46 @@
+! ============================================================
+! ISP-Router (Cisco 2911): WAN / service provider router
+! Role: transit between Farm site and Control Center, OSPF, SSH
+! Lab credentials: simulation only
+! ============================================================
+enable
+configure terminal
+hostname ISP-Router
+no ip domain-lookup
+enable secret isp@123
+banner motd #Authorized access only - ISP WAN Router#
+!
+interface GigabitEthernet0/0
+ description WAN-to-Farm-Router
+ ip address 172.16.0.2 255.255.255.252
+ no shutdown
+!
+interface GigabitEthernet0/1
+ shutdown
+!
+interface GigabitEthernet0/2
+ description WAN-to-Control-Center
+ ip address 172.16.0.5 255.255.255.252
+ no shutdown
+!
+router ospf 1
+ router-id 2.2.2.2
+ network 172.16.0.0 0.0.0.3 area 0
+ network 172.16.0.4 0.0.0.3 area 0
+!
+ip domain-name smartfarm.local
+username admin privilege 15 secret admin@123
+crypto key generate rsa
+ 1024
+ip ssh version 2
+!
+line console 0
+ password console@123
+ login
+!
+line vty 0 4
+ login local
+ transport input ssh
+!
+end
+write memory
