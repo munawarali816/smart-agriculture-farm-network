@@ -5,9 +5,9 @@
 | Member | Role | Owns |
 |---|---|---|
 | Munawar Ali (@munawarali816) | Network design lead | `network-design/` (topology, IP plan, routing, VLANs) |
-| Member 2 | IoT and wireless | IoT devices, access points, device registration |
-| Member 3 | Control center | IoT server, irrigation rules, DNS/Web server |
-| Member 4 | Security and QA | `security/`, `testing/`, `docs/` |
+| Muhammad Hamza | IoT and wireless | IoT devices, access points, device registration |
+| Rehan Tariq | Control center | IoT server, irrigation rules, DNS/Web server |
+| Salman Safdar | Security and QA | `security/`, `testing/`, `docs/` |
 
 ## Working Agreement
 
@@ -19,6 +19,6 @@
 
 | Date | Attendees | Discussion | Action Items |
 |---|---|---|---|
-| 2026-12-14 | All | Project kickoff, repository and folder structure created | Each member reviews their area |
-| 2026-12-15 | All | Topology built in Packet Tracer: routing, VLANs, DHCP, IoT, security | Collect test screenshots, start report |
+| 2026-12-14 | Munawar, Hamza, Rehan, Salman | Project kickoff, repository and folder structure created | Each member reviews their area |
+| 2026-12-15 | Munawar, Hamza, Rehan, Salman | Topology built in Packet Tracer: routing, VLANs, DHCP, IoT, security | Collect test screenshots, start report |
 | | | | |

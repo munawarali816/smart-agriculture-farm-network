@@ -286,9 +286,9 @@ smart-agriculture-farm-network/
 | Member | Responsibility |
 |---|---|
 | **Munawar Ali** ([@munawarali816](https://github.com/munawarali816)) | Network design, topology, routing and switching |
-| *Member 2* | IoT devices, wireless field zones |
-| *Member 3* | Control center: IoT server, irrigation rules, DNS/Web |
-| *Member 4* | Security, testing and documentation |
+| **Muhammad Hamza** | IoT devices, wireless field zones |
+| **Rehan Tariq** | Control center: IoT server, irrigation rules, DNS/Web |
+| **Salman Safdar** | Security, testing and documentation |
 
 **Course:** Computer Networks · **Institution:** Namal University
 
